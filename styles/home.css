@@ -62,3 +62,18 @@
   border-radius: 20px;
   border: 1px solid black;
 }
+
+.nav-links a{
+  background-color: purple;
+  color: white;
+
+  padding: 8px 12px;
+  border-radius: 30px;
+
+}
+
+.nav-links a:hover{
+  color: rgb(229, 255, 0);
+  padding: 10px 14px;
+ 
+}
